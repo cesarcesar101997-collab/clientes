@@ -1,0 +1,9 @@
+{
+  "name": "TrackMaster - Seguimiento de Clientes",
+  "description": "Aplicación para seguimiento de clientes, control de entregas, reportes de supervisión y gestión de incidencias.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
